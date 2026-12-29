@@ -1,15 +1,19 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Jack Harris. Design engineer working on design systems and internal tools. Tokens, not hex codes. Every state is designed. Accessibility is part of done.">
+  <img src="./assets/hero.svg" width="100%" alt="Jack Harris. Contribution totals and streaks for the last year.">
 </p>
 
 <p align="center">
-  <img src="./assets/focus.svg" width="100%" alt="Design systems: tokens, components and the rules that keep a hundred screens feeling like one. Internal tools: enterprise apps people use all day, fast, dense and honest about every state. Design engineering: from wireframe to shipped code, with the design decisions made in the browser.">
+  <img src="./assets/stats.svg" width="100%" alt="Contributions in the last year, current streak, longest streak and best day.">
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Works with TypeScript, React, Next.js, Tailwind CSS, design tokens, accessibility, Playwright, SVG, CSS, Node.js, PostgreSQL, Azure, Docker, GitHub Actions, pnpm, Turborepo, Power BI and dbt.">
+  <img src="./assets/heatmap.svg" width="100%" alt="Contribution calendar for the last year.">
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Hand-written SVG. No trackers, no widgets.">
+  <img src="./assets/activity.svg" width="100%" alt="Weekly contributions over the last year and average contributions by weekday.">
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Refreshed daily. Hand-written SVG, no trackers.">
 </p>

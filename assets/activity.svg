@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236" role="img" aria-labelledby="t">
+<title id="t">Weekly contributions over the last 52 weeks, peaking at 282. Average by weekday: Monday 7.3, Tuesday 9.1, Wednesday 9.1, Thursday 11.1, Friday 3.3, Saturday 0.4, Sunday 1.5.</title>
+<defs>
+<clipPath id="clip"><rect width="840" height="236" rx="16"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121828"/><stop offset="1" stop-color="#0a0d14"/></linearGradient>
+
+<linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5eead4" stop-opacity=".32"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient>
+<filter id="gl" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.h{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600;fill:#e6edf3}
+.ax{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:10.5px;fill:#93a1b3}
+
+.ln{fill:none;stroke:#5eead4;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;animation:dr 2.6s cubic-bezier(.4,0,.2,1) .3s both}
+@keyframes dr{from{stroke-dashoffset:1}}
+.area{animation:fa 1.4s ease 1.8s both}
+@keyframes fa{from{opacity:0}}
+.lbl{animation:fa .8s ease 2.6s both}
+.bar{transform-box:fill-box;transform-origin:center bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleY(0)}}
+.end{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.15}50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="840" height="236" fill="url(#bg)"/>
+
+<text class="h" x="24" y="33">Weekly contributions</text>
+<text class="ax" x="24" y="49">Last 52 full weeks</text>
+<line x1="58" x2="556" y1="190" y2="190" stroke="rgba(255,255,255,0.16)"/><text class="ax" x="50" y="193.5" text-anchor="end">0</text><line x1="58" x2="556" y1="126" y2="126" stroke="rgba(255,255,255,0.07)"/><text class="ax" x="50" y="129.5" text-anchor="end">250</text><line x1="58" x2="556" y1="62" y2="62" stroke="rgba(255,255,255,0.07)"/><text class="ax" x="50" y="65.5" text-anchor="end">500</text>
+<text class="ax" x="67.76" y="207" text-anchor="middle">Jan</text><text class="ax" x="145.88" y="207" text-anchor="middle">Mar</text><text class="ax" x="233.76" y="207" text-anchor="middle">May</text><text class="ax" x="321.65" y="207" text-anchor="middle">Jul</text><text class="ax" x="409.53" y="207" text-anchor="middle">Sep</text><text class="ax" x="487.65" y="207" text-anchor="middle">Nov</text>
+<path class="area" d="M58 190L67.76 190L77.53 190L87.29 190L97.06 190L106.82 190L116.59 190L126.35 190L136.12 190L145.88 190L155.65 190L165.41 190L175.18 190L184.94 190L194.71 190L204.47 190L214.24 190L224 190L233.76 190L243.53 190L253.29 190L263.06 190L272.82 190L282.59 190L292.35 190L302.12 190L311.88 190L321.65 190L331.41 190L341.18 190L350.94 188.46L360.71 183.86L370.47 188.46L380.24 190L390 176.94L399.76 137.26L409.53 165.17L419.29 183.86L429.06 175.92L438.82 168.24L448.59 173.36L458.35 173.36L468.12 175.41L477.88 149.3L487.65 134.19L497.41 151.86L507.18 117.81L516.94 160.56L526.71 145.46L536.47 165.17L546.24 141.36L556 178.22L556 190L58 190Z" fill="url(#ar)"/>
+<path id="ln" class="ln" pathLength="1" d="M58 190L67.76 190L77.53 190L87.29 190L97.06 190L106.82 190L116.59 190L126.35 190L136.12 190L145.88 190L155.65 190L165.41 190L175.18 190L184.94 190L194.71 190L204.47 190L214.24 190L224 190L233.76 190L243.53 190L253.29 190L263.06 190L272.82 190L282.59 190L292.35 190L302.12 190L311.88 190L321.65 190L331.41 190L341.18 190L350.94 188.46L360.71 183.86L370.47 188.46L380.24 190L390 176.94L399.76 137.26L409.53 165.17L419.29 183.86L429.06 175.92L438.82 168.24L448.59 173.36L458.35 173.36L468.12 175.41L477.88 149.3L487.65 134.19L497.41 151.86L507.18 117.81L516.94 160.56L526.71 145.46L536.47 165.17L546.24 141.36L556 178.22"/>
+<g class="lbl"><text class="ax" x="507.18" y="108.81" text-anchor="middle" fill="#e6edf3" style="fill:#e6edf3">282</text>
+<circle class="end" cx="556" cy="178.22" r="9" fill="#5eead4"/>
+<circle cx="556" cy="178.22" r="4" fill="#5eead4" stroke="#0a0d14" stroke-width="2"/></g>
+<g><circle r="5" fill="#fff" filter="url(#gl)" opacity=".9"/><circle r="2" fill="#fff"/><animateMotion dur="9s" begin="3s" repeatCount="indefinite" path="M58 190L67.76 190L77.53 190L87.29 190L97.06 190L106.82 190L116.59 190L126.35 190L136.12 190L145.88 190L155.65 190L165.41 190L175.18 190L184.94 190L194.71 190L204.47 190L214.24 190L224 190L233.76 190L243.53 190L253.29 190L263.06 190L272.82 190L282.59 190L292.35 190L302.12 190L311.88 190L321.65 190L331.41 190L341.18 190L350.94 188.46L360.71 183.86L370.47 188.46L380.24 190L390 176.94L399.76 137.26L409.53 165.17L419.29 183.86L429.06 175.92L438.82 168.24L448.59 173.36L458.35 173.36L468.12 175.41L477.88 149.3L487.65 134.19L497.41 151.86L507.18 117.81L516.94 160.56L526.71 145.46L536.47 165.17L546.24 141.36L556 178.22"/></g>
+<line x1="588" x2="588" y1="24" y2="212" stroke="rgba(255,255,255,0.09)"/>
+<text class="h" x="620" y="33">Average by weekday</text>
+<text class="ax" x="620" y="49">Contributions per day</text>
+<line x1="614" x2="818" y1="190" y2="190" stroke="rgba(255,255,255,.16)"/>
+<path class="bar" style="animation-delay:0.5s" d="M620 190V119.43Q620 115.43 624 115.43H634Q638 115.43 638 119.43V190Z" fill="#a78bfa" opacity="0.55"/><text class="ax" x="629" y="207" text-anchor="middle">Mo</text><path class="bar" style="animation-delay:0.59s" d="M649 190V101.08Q649 97.08 653 97.08H663Q667 97.08 667 101.08V190Z" fill="#a78bfa" opacity="0.55"/><text class="ax" x="658" y="207" text-anchor="middle">Tu</text><path class="bar" style="animation-delay:0.68s" d="M678 190V100.67Q678 96.67 682 96.67H692Q696 96.67 696 100.67V190Z" fill="#a78bfa" opacity="0.55"/><text class="ax" x="687" y="207" text-anchor="middle">We</text><path class="bar" style="animation-delay:0.77s" d="M707 190V80Q707 76 711 76H721Q725 76 725 80V190Z" fill="#a78bfa" opacity="1"/><text class="ax" x="716" y="207" text-anchor="middle">Th</text><text class="ax" x="716" y="70" text-anchor="middle" style="fill:#e6edf3">11.1</text><path class="bar" style="animation-delay:0.86s" d="M736 190V159.94Q736 155.94 740 155.94H750Q754 155.94 754 159.94V190Z" fill="#a78bfa" opacity="0.55"/><text class="ax" x="745" y="207" text-anchor="middle">Fr</text><path class="bar" style="animation-delay:0.95s" d="M765 190V187.84Q765 185.67 767.1658031088083 185.67H780.8341968911917Q783 185.67 783 187.84V190Z" fill="#a78bfa" opacity="0.55"/><text class="ax" x="774" y="207" text-anchor="middle">Sa</text><path class="bar" style="animation-delay:1.04s" d="M794 190V178.55Q794 174.55 798 174.55H808Q812 174.55 812 178.55V190Z" fill="#a78bfa" opacity="0.55"/><text class="ax" x="803" y="207" text-anchor="middle">Su</text>
+</g>
+<rect x=".5" y=".5" width="839" height="235" rx="15.5" fill="none" stroke="rgba(255,255,255,0.09)"/>
+</svg>
